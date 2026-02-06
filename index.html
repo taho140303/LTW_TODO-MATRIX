@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eisenhower Matrix - Thanh Thảo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Info Column -->
+        <aside class="info-column">
+            <div class="profile-card">
+                <div class="avatar-container">
+                    <img src="images/avatar.jpg" alt="Avatar" class="avatar">
+                </div>
+                <h2 class="name">Nguyễn Thị Thanh Thảo</h2>
+                <p class="mssv">MSSV: 231A290068</p>
+            </div>
+
+            <div class="task-input-section">
+                <h3>Thêm công việc mới</h3>
+                <form id="taskForm">
+                    <div class="form-group">
+                        <label for="taskName">Tên công việc</label>
+                        <input type="text" id="taskName" placeholder="Nhập tên công việc..." required
+                            autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="taskPriority">Độ ưu tiên</label>
+                        <select id="taskPriority" required>
+                            <option value="" disabled selected>Chọn độ ưu tiên</option>
+                            <option value="1">1 - Quan trọng & Khẩn cấp</option>
+                            <option value="2">2 - Quan trọng & Không khẩn cấp</option>
+                            <option value="3">3 - Không quan trọng & Khẩn cấp</option>
+                            <option value="4">4 - Không quan trọng & Không khẩn cấp</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-add">Thêm công việc</button>
+                </form>
+            </div>
+        </aside>
+
+        <!-- Task Board Column -->
+        <main class="task-board">
+            <header class="board-header">
+                <h1>Ma trận Eisenhower</h1>
+            </header>
+
+            <div class="matrix-grid">
+                <!--1 -->
+                <div class="quadrant q1" data-priority="1">
+                    <div class="quadrant-header">
+                        <span class="badge">1</span>
+                        <h3>Quan trọng & Khẩn cấp</h3>
+                    </div>
+                    <div class="task-list" id="list-1">
+                        <!--task -->
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="quadrant q2" data-priority="2">
+                    <div class="quadrant-header">
+                        <span class="badge">2</span>
+                        <h3>Quan trọng & Không khẩn cấp</h3>
+                    </div>
+                    <div class="task-list" id="list-2"></div>
+                </div>
+
+                <!-- 3 -->
+                <div class="quadrant q3" data-priority="3">
+                    <div class="quadrant-header">
+                        <span class="badge">3</span>
+                        <h3>Không quan trọng & Khẩn cấp</h3>
+                    </div>
+                    <div class="task-list" id="list-3"></div>
+                </div>
+
+                <!-- 4 -->
+                <div class="quadrant q4" data-priority="4">
+                    <div class="quadrant-header">
+                        <span class="badge">4</span>
+                        <h3>Không quan trọng & Không khẩn cấp</h3>
+                    </div>
+                    <div class="task-list" id="list-4"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
